@@ -1,0 +1,28 @@
+{
+  "name": "jarvis-assistant",
+  "version": "1.0.0",
+  "description": "Futuristic J.A.R.V.I.S.-inspired AI Assistant with holographic interface",
+  "private": true,
+  "scripts": {
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && python3 main.py",
+    "dev": "concurrently \"npm run dev:frontend\" \"npm run dev:backend\"",
+    "build:frontend": "cd frontend && npm run build",
+    "build": "npm run build:frontend",
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && python3 -m pip install -r requirements.txt",
+    "lint": "cd frontend && npm run lint"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": [
+    "AI",
+    "assistant",
+    "J.A.R.V.I.S.",
+    "holographic",
+    "voice-controlled",
+    "futuristic"
+  ],
+  "author": "",
+  "license": "MIT"
+}
